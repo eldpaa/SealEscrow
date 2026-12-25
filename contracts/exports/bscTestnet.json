@@ -1,0 +1,20 @@
+{
+  "network": "bscTestnet",
+  "chainId": 97,
+  "explorerUrl": "https://testnet.bscscan.com",
+  "relayerUrl": "https://relayer.testnet.zama.org",
+  "deployedAt": "2026-12-22T18:28:39.829Z",
+  "deployer": "0x0a9d0f1fbb9dcdd71d87cfb9ef6101f4280231fb",
+  "txHash": "0xe15d4f1583dbb01b41a5fb07daf6c38d66f2669ef37cef86547b9e0146581495",
+  "blockNumber": "150008089",
+  "contracts": {
+    "SealEscrow": "0xB211039f1AEEBA5115934EfFab758CCD0773B9fc",
+    "cUSDCMock": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+    "USDCMock": "0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC",
+    "ACL": "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",
+    "FHEVMExecutor": "0x24f6bBCd97E2FE90E43cb9C32B89A9828d8Ece08",
+    "KMSVerifier": "0x1F7CAD0c05fDED5F988683AdfDB4F242b310cdcB",
+    "InputVerifier": "0xDd378841F0125656b97818d9d371e1027Df4c424",
+    "WrappersRegistry": "0x84c5B9669b1BA109D31096c64AFEF1473Ac4Db43"
+  }
+}

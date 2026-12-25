@@ -1,0 +1,519 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Light Theme — #3C Contrast Card (pure #ffffff inner blocks inside soft #f5f5f7 card) */
+  :root {
+    --surface-0: #efefef; /* neutral soft canvas */
+    --surface-1: #f5f5f7; /* calm off-white card */
+    --surface-2: #ffffff; /* pure white inputs / tracks / tiles */
+    --surface-3: #f0f0f2; /* subtle hover */
+    --surface-glass: rgba(255, 255, 255, 0.72);
+    --glass-edge: rgba(255, 255, 255, 0.94);
+
+    --text-primary: #141416;
+    --text-secondary: #52525b;
+    --text-muted: #71717a;
+
+    /* 10% Accent — Actions & Selected Only */
+    --accent: #4f5ef7;
+    --accent-hover: #404ee6;
+    --accent-foreground: #ffffff;
+    --accent-soft: rgba(79, 94, 247, 0.1);
+    --accent-text: #3b49d9;
+
+    /* Restrained semantic states */
+    --status-ok-bg: rgba(34, 134, 110, 0.12);
+    --status-ok-text: #1b6b58;
+    --status-warn-bg: rgba(168, 120, 44, 0.12);
+    --status-warn-text: #8a5e1d;
+    --status-danger-bg: rgba(186, 56, 72, 0.12);
+    --status-danger-text: #9e2d3b;
+
+    /* "Simple Card" shadow (light): crisp white top inner highlight + clean soft neutral drop */
+    --shadow-card:
+      inset 0 1px 0 rgba(255, 255, 255, 0.95),
+      0 22px 44px -16px rgba(0, 0, 0, 0.12),
+      0 8px 18px -8px rgba(0, 0, 0, 0.08),
+      0 1px 2px rgba(0, 0, 0, 0.04);
+    --shadow-header:
+      inset 0 1px 0 rgba(255, 255, 255, 0.9),
+      0 14px 28px -12px rgba(0, 0, 0, 0.09),
+      0 4px 10px -4px rgba(0, 0, 0, 0.05);
+    --shadow-pill:
+      inset 0 1px 0 rgba(255, 255, 255, 0.95),
+      0 18px 36px -12px rgba(0, 0, 0, 0.11),
+      0 6px 14px -6px rgba(0, 0, 0, 0.06),
+      0 1px 2px rgba(0, 0, 0, 0.03);
+    --shadow-thumb:
+      0 0 0 1px rgba(15, 23, 42, 0.045),
+      0 4px 10px -4px rgba(15, 23, 42, 0.08),
+      0 1px 2px rgba(15, 23, 42, 0.03);
+    --shadow-cta:
+      inset 0 1px 0 rgba(255, 255, 255, 0.22),
+      0 12px 24px -8px rgba(79, 94, 247, 0.34),
+      0 4px 10px -4px rgba(0, 0, 0, 0.08);
+
+    --border: 220 18% 88%;
+    --input: 220 18% 88%;
+    --ring: 235 91% 64%;
+    --focus-ring:
+      0 0 0 1.5px rgba(15, 23, 42, 0.28),
+      0 0 0 4px rgba(15, 23, 42, 0.06);
+    --radius: 0.5rem;
+
+    /* Motion tokens (preserved verbatim) */
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  }
+
+  /* Dark Theme — Charcoal Canvas (#0E0E11) + Raised Card (#17171B) + Recessed Inset (#111114) */
+  .dark {
+    --surface-0: #0e0e11; /* page background */
+    --surface-1: #17171b; /* primary card */
+    --surface-2: #111114; /* recessed sub-panel / inset */
+    --surface-3: #222228; /* subtle hover / active raised */
+    --surface-glass: rgba(23, 23, 27, 0.78);
+    --glass-edge: rgba(255, 255, 255, 0.06);
+
+    --text-primary: #f7f7fa;
+    --text-secondary: #a8a8b3;
+    --text-muted: #8b8b96;
+
+    /* 10% Accent — Actions & Selected Only */
+    --accent: #5b6cff;
+    --accent-hover: #6e7dff;
+    --accent-foreground: #ffffff;
+    --accent-soft: rgba(91, 108, 255, 0.16);
+    --accent-text: #a5b0ff;
+
+    /* Restrained semantic states */
+    --status-ok-bg: rgba(74, 168, 152, 0.14);
+    --status-ok-text: #8cd6c8;
+    --status-warn-bg: rgba(196, 155, 84, 0.14);
+    --status-warn-text: #e0c38a;
+    --status-danger-bg: rgba(196, 92, 106, 0.15);
+    --status-danger-text: #eb9ea8;
+
+    /* Multi-layer "Good Shadow" (dark): soft ambient + subtle top inner highlight */
+    --shadow-card:
+      inset 0 1px 0 rgba(255, 255, 255, 0.06),
+      0 22px 48px -16px rgba(0, 0, 0, 0.52),
+      0 8px 20px -8px rgba(0, 0, 0, 0.34);
+    --shadow-header:
+      inset 0 -1px 0 rgba(255, 255, 255, 0.05),
+      0 14px 32px -12px rgba(0, 0, 0, 0.48),
+      0 4px 12px -4px rgba(0, 0, 0, 0.28);
+    --shadow-pill:
+      inset 0 1px 0 rgba(255, 255, 255, 0.06),
+      0 18px 36px -12px rgba(0, 0, 0, 0.5),
+      0 6px 16px -6px rgba(0, 0, 0, 0.3);
+    --shadow-thumb:
+      inset 0 1px 0 rgba(255, 255, 255, 0.07),
+      0 4px 10px -2px rgba(0, 0, 0, 0.42);
+    --shadow-cta:
+      inset 0 1px 0 rgba(255, 255, 255, 0.16),
+      0 14px 28px -8px rgba(91, 108, 255, 0.36),
+      0 4px 12px -4px rgba(0, 0, 0, 0.28);
+
+    --border: 240 6% 22%;
+    --input: 240 6% 22%;
+    --ring: 234 100% 68%;
+    --focus-ring:
+      0 0 0 1.5px rgba(255, 255, 255, 0.28),
+      0 0 0 4px rgba(255, 255, 255, 0.06);
+  }
+
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-optical-sizing: auto;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior: none;
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    background-color: var(--surface-0);
+    color: var(--text-primary);
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 0em;
+    padding-bottom: env(safe-area-inset-bottom);
+    transition: background-color 240ms var(--ease-out), color 240ms var(--ease-out);
+  }
+
+  /* Headings: optical sizing, Fraunces #1 Crisp Product (SOFT 0, WONK 0) */
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-serif {
+    font-family: 'Fraunces', Georgia, serif;
+    font-optical-sizing: auto;
+    font-variation-settings: 'SOFT' 0, 'WONK' 0;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+
+  /* Paragraphs: Balanced (#2) 1.60 line-height & 0em tracking */
+  p {
+    line-height: 1.6;
+    letter-spacing: 0em;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+    touch-action: manipulation;
+  }
+
+  button,
+  [role='tab'] {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  /* Instant pointer-down response across interactive surfaces */
+  button:active:not(:disabled),
+  [role='tab']:active:not(:disabled) {
+    transition-duration: 90ms;
+  }
+
+  code,
+  .font-mono {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Match native form controls (calendar picker icon & popup) to active theme */
+  :root {
+    color-scheme: light;
+  }
+  .dark {
+    color-scheme: dark;
+  }
+
+  /* Pull datetime-local calendar icon snugly next to the timestamp & keep it crisp */
+  input[type='datetime-local'] {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  input[type='datetime-local']::-webkit-datetime-edit {
+    flex: 0 0 auto;
+    padding-right: 0;
+  }
+  input[type='datetime-local']::-webkit-calendar-picker-indicator {
+    margin-left: 10px;
+    cursor: pointer;
+    opacity: 0.72;
+    transition: opacity 150ms ease;
+  }
+  input[type='datetime-local']::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+  }
+}
+
+/* Light Mode #3C Contrast Card elevation for pure-white inner controls (zero effect on .dark) */
+html:not(.dark) .sealescrow-tile,
+html:not(.dark) input:not([type='checkbox']):not([type='radio']):not([type='datetime-local']),
+html:not(.dark) nav[role='tablist'],
+html:not(.dark) [role='tablist'],
+html:not(.dark) header.sealescrow-float-pill .rounded-full[class*='bg-[var(--surface-2)]'] {
+  box-shadow:
+    0 0 0 1px rgba(15, 23, 42, 0.05),
+    0 4px 10px -4px rgba(15, 23, 42, 0.08),
+    0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+/* Pointer-gated subtle surface elevation shift on hover (prevents sticky hover on touch devices) */
+@media (hover: hover) and (pointer: fine) {
+  .sealescrow-card {
+    transition: background-color 180ms ease, box-shadow 180ms ease;
+  }
+  .sealescrow-tile {
+    transition: background-color 180ms ease;
+  }
+  .sealescrow-tile:hover {
+    background-color: var(--surface-3);
+  }
+}
+
+/* View Transitions API — clean crossfade for theme switch */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) {
+  z-index: 1;
+}
+::view-transition-new(root) {
+  z-index: 2;
+}
+
+/* Accessibility: gentler motion (keep opacity comprehension, drop transform movement) */
+@media (prefers-reduced-motion: reduce) {
+  button,
+  a,
+  [role='tab'] {
+    transition-property: opacity, background-color, color !important;
+    transform: none !important;
+  }
+  .sealescrow-boil-char {
+    animation: none !important;
+  }
+}
+
+/* Boiling micro-tremble for destructive Hold-to-Confirm label (GPU transform-only, off main thread) */
+@keyframes sealescrow-boil {
+  0% {
+    transform: translate3d(0px, 0px, 0) rotate(0deg);
+  }
+  20% {
+    transform: translate3d(-0.6px, 0.9px, 0) rotate(-1.2deg);
+  }
+  40% {
+    transform: translate3d(0.8px, -1px, 0) rotate(1.1deg);
+  }
+  60% {
+    transform: translate3d(-0.9px, -0.5px, 0) rotate(-0.8deg);
+  }
+  80% {
+    transform: translate3d(0.6px, 0.8px, 0) rotate(1.3deg);
+  }
+  100% {
+    transform: translate3d(0px, 0px, 0) rotate(0deg);
+  }
+}
+
+.sealescrow-boil-char {
+  display: inline-block;
+  will-change: transform;
+  animation: sealescrow-boil 520ms ease-in-out infinite;
+}
+
+/* Deal action buttons (Decrypt / Release / Cancel): stay distinct over hovered tile & move box+icon+text together */
+.sealescrow-deal-btn {
+  background-color: var(--surface-1);
+  box-shadow: var(--shadow-thumb);
+  transition:
+    transform 160ms cubic-bezier(0.23, 1, 0.32, 1),
+    background-color 150ms ease,
+    box-shadow 160ms ease,
+    opacity 150ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .sealescrow-deal-btn:hover:not(:disabled) {
+    background-color: var(--surface-1);
+    transform: translateY(-1px);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.9),
+      0 8px 18px -6px rgba(0, 0, 0, 0.14),
+      0 2px 6px rgba(0, 0, 0, 0.06);
+  }
+  .dark .sealescrow-deal-btn:hover:not(:disabled) {
+    background-color: #202026;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.1),
+      0 8px 18px -6px rgba(0, 0, 0, 0.55);
+  }
+}
+
+.sealescrow-deal-btn:active:not(:disabled) {
+  transform: translateY(0px) scale(0.97);
+  transition-duration: 90ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sealescrow-deal-btn {
+    transition-property: opacity, background-color, box-shadow !important;
+    transform: none !important;
+  }
+}
+
+/* Padlock shackle unlock micro-interaction — strictly closed until cursor enters or clicks blue button */
+.sealescrow-lock-shackle {
+  transform-box: view-box;
+  transform-origin: 17px 11px;
+  transform: none;
+  transition: transform 280ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.sealescrow-lock-body {
+  transform-box: view-box;
+  transform-origin: 12px 16.5px;
+  transform: none;
+  transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .sealescrow-lock-btn:hover:not(:disabled) .sealescrow-lock-shackle {
+    transform: translateY(-2.4px) rotate(18deg);
+  }
+}
+
+.sealescrow-lock-open .sealescrow-lock-shackle,
+.sealescrow-lock-btn:active:not(:disabled) .sealescrow-lock-shackle,
+.sealescrow-lock-btn:hover.sealescrow-lock-open .sealescrow-lock-shackle {
+  transform: translateY(-3.4px) rotate(32deg);
+  transition-duration: 200ms;
+}
+
+.sealescrow-lock-open .sealescrow-lock-body,
+.sealescrow-lock-btn:active:not(:disabled) .sealescrow-lock-body {
+  transform: translateY(0.8px) scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sealescrow-lock-shackle,
+  .sealescrow-lock-body {
+    transition: none !important;
+    transform: none !important;
+  }
+  .sealescrow-shield-pop,
+  .sealescrow-check-draw,
+  .sealescrow-alert-shake {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
+
+/* ShieldAlert micro-interaction on Check On-Chain ACL Status */
+@keyframes sealescrow-alert-shake {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  20% {
+    transform: rotate(-10deg) scale(1.1);
+  }
+  42% {
+    transform: rotate(9deg) scale(1.12);
+  }
+  65% {
+    transform: rotate(-5deg) scale(1.04);
+  }
+  84% {
+    transform: rotate(3deg) scale(1.01);
+  }
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+.sealescrow-alert-shake {
+  transform-origin: 50% 60%;
+  animation: sealescrow-alert-shake 460ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .group:hover .sealescrow-alert-hover {
+    animation: sealescrow-alert-shake 460ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+}
+
+/* ShieldCheck success micro-interaction on ACL delegation */
+@keyframes sealescrow-shield-pop {
+  0% {
+    transform: scale(1);
+  }
+  38% {
+    transform: scale(1.24);
+  }
+  70% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes sealescrow-check-draw {
+  0% {
+    stroke-dashoffset: 12;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.sealescrow-shield-pop {
+  transform-origin: center;
+  animation: sealescrow-shield-pop 440ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.sealescrow-check-draw {
+  stroke-dasharray: 12;
+  stroke-dashoffset: 12;
+  animation: sealescrow-check-draw 340ms 80ms cubic-bezier(0.23, 1, 0.32, 1) forwards;
+}
+
+/* Translucent floating Dynamic-Island capsule material ("Glass Card — A modern, soft layer", neutral frosted glass) */
+.sealescrow-float-pill {
+  background-color: rgba(255, 255, 255, 0.56);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(255, 255, 255, 0.34) 100%
+  );
+  backdrop-filter: blur(28px) saturate(190%);
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.92),
+    inset 0 -1px 0 0 rgba(255, 255, 255, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.65),
+    var(--shadow-pill);
+  transition: background-color 240ms var(--ease-out), box-shadow 240ms var(--ease-out);
+}
+
+.dark .sealescrow-float-pill {
+  background-color: rgba(23, 23, 27, 0.58);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(255, 255, 255, 0.01) 100%
+  );
+  backdrop-filter: blur(28px) saturate(185%);
+  -webkit-backdrop-filter: blur(28px) saturate(185%);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
+    inset 0 -1px 0 0 rgba(255, 255, 255, 0.04),
+    0 0 0 1px rgba(255, 255, 255, 0.07),
+    var(--shadow-pill);
+}
+
+/* Accessibility: solid high-contrast surfaces when reduced transparency is requested */
+@media (prefers-reduced-transparency: reduce) {
+  header,
+  .sealescrow-float-pill,
+  .sealescrow-card,
+  [role='tablist'] {
+    backdrop-filter: none !important;
+    background-color: var(--surface-1) !important;
+  }
+}
+
+/* Accessibility: crisp surface edges when high contrast is requested */
+@media (prefers-contrast: more) {
+  .sealescrow-card,
+  .sealescrow-tile,
+  header {
+    border: 1px solid var(--text-muted) !important;
+  }
+}
+
+/* Translucent chrome material (scroll-under glass + subtle light-catching edge) */
+.sealescrow-glass {
+  background-color: var(--surface-glass);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid var(--glass-edge);
+  transition: background-color 240ms var(--ease-out), border-color 240ms var(--ease-out);
+}

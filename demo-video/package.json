@@ -1,0 +1,24 @@
+{
+  "name": "sealescrow-demo-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "60-second clean modern founder demo video for SealEscrow (1080p 16:9)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts SealEscrowFounderDemo out/sealescrow-founder-demo.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.286",
+    "@remotion/google-fonts": "4.0.286",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.286"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.18",
+    "@types/node": "22.10.7",
+    "playwright": "1.50.1",
+    "typescript": "5.7.3"
+  }
+}

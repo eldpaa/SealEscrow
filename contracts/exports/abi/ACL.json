@@ -1,0 +1,130 @@
+[
+  {
+    "name": "delegateForUserDecryption",
+    "type": "function",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "type": "address",
+        "name": "delegate"
+      },
+      {
+        "type": "address",
+        "name": "contractAddress"
+      },
+      {
+        "type": "uint64",
+        "name": "expirationDate"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "name": "revokeDelegationForUserDecryption",
+    "type": "function",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "type": "address",
+        "name": "delegate"
+      },
+      {
+        "type": "address",
+        "name": "contractAddress"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "name": "getUserDecryptionDelegationExpirationDate",
+    "type": "function",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "type": "address",
+        "name": "delegator"
+      },
+      {
+        "type": "address",
+        "name": "delegate"
+      },
+      {
+        "type": "address",
+        "name": "contractAddress"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "uint64"
+      }
+    ]
+  },
+  {
+    "name": "isHandleDelegatedForUserDecryption",
+    "type": "function",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "type": "address",
+        "name": "delegator"
+      },
+      {
+        "type": "address",
+        "name": "delegate"
+      },
+      {
+        "type": "address",
+        "name": "contractAddress"
+      },
+      {
+        "type": "bytes32",
+        "name": "handle"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "name": "isAllowed",
+    "type": "function",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "type": "bytes32",
+        "name": "handle"
+      },
+      {
+        "type": "address",
+        "name": "account"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "name": "persistAllowed",
+    "type": "function",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "type": "bytes32",
+        "name": "handle"
+      },
+      {
+        "type": "address",
+        "name": "account"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ]
+  }
+]

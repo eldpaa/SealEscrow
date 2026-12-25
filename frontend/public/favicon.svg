@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34" fill="none">
+  <clipPath id="c"><circle cx="17" cy="17" r="17" /></clipPath>
+  <g clip-path="url(#c)">
+    <circle cx="17" cy="17" r="17" fill="#0e0e11" />
+    <path
+      d="M19.2 34.5C15.2 32.8 11.4 30.2 10.1 25.8C9.2 22.8 10.1 20.6 12.2 20.4C13.5 20.3 14.5 21.1 15.6 21.8C18.2 22.9 21.2 21.8 21.9 19.3C22.6 16.9 20.8 15.1 17.5 14.3C14.1 13.5 12.3 11.8 12.8 9.2C13.3 6.7 15.7 5.3 18.2 5.9C19.8 6.3 20.9 7.3 21.3 8.8C21.8 10.4 23.2 10.5 24.4 9.1C25.9 7.2 26.8 3.6 27.1 -0.5"
+      stroke="#ffffff"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>

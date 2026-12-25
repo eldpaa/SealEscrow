@@ -1,0 +1,41 @@
+# Internal blueprint & secrets (never commit)
+AGENT_BLUEPRINT.md
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+
+# FHEVM & Hardhat build artifacts
+fhevmTemp/
+artifacts/
+cache/
+coverage/
+.coverage_artifacts/
+.coverage_cache/
+.coverage_contracts/
+coverage.json
+types/
+typechain-types/
+deployments/
+ignition/deployments/
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
+tmp/
+*.tsbuildinfo
+
+# Non-npm lockfiles (strictly locked to npm package-lock.json)
+bun.lock
+bun.lockb
+yarn.lock
+pnpm-lock.yaml
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

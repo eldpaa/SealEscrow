@@ -1,0 +1,22 @@
+{
+  "executedAt": "2026-12-22T18:40:34.289Z",
+  "chainId": 97,
+  "escrowAddress": "0xB211039f1AEEBA5115934EfFab758CCD0773B9fc",
+  "clientAddress": "0x0A9d0F1fBB9dCDd71D87CFB9Ef6101F4280231Fb",
+  "vendorAddress": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "dealId": "1",
+  "encryptedAmountHandle": "0xd468a585ab1abfb77d727e3430d5275f33d3f3fe3cff00000000000000610500",
+  "memoHash": "0xcf0878560c04d52d71a3d27352fca03e90e5873b421c6bc2d65832316355c2a7",
+  "transactions": {
+    "mintTx": "0x38e15d92a814d736ae104e66d8456a717a377718a540ecb4d7290fb26b404ea9",
+    "approveTx": "0x3d734df2809c7760fd6118f5420af0f3dcc1af4a0f4a5d207f260464a2d45d10",
+    "wrapTx": "0x01f32c47c768895f0eab82f4a0757d6620b9bb4338eba15dacd7f39ccd511e7a",
+    "fundTx": "0xd8b3b62871739d73648b6c205a49ae0b8d8fcdd42440f31733c772faf6d37df9",
+    "releaseTx": "0x8a6aafe1fa261fb84620534b307c312cc13b91d9a3df2e2cc4b66caa5b836145"
+  },
+  "explorerLinks": {
+    "contract": "https://testnet.bscscan.com/address/0xB211039f1AEEBA5115934EfFab758CCD0773B9fc",
+    "fundTx": "https://testnet.bscscan.com/tx/0xd8b3b62871739d73648b6c205a49ae0b8d8fcdd42440f31733c772faf6d37df9",
+    "releaseTx": "https://testnet.bscscan.com/tx/0x8a6aafe1fa261fb84620534b307c312cc13b91d9a3df2e2cc4b66caa5b836145"
+  }
+}
